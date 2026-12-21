@@ -1,0 +1,6 @@
+node_modules/
+config.json
+logs/
+licenses/
+*.log
+m365-kit.zip

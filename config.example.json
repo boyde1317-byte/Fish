@@ -1,0 +1,17 @@
+{
+  "port": 8080,
+  "host": "127.0.0.1",
+  "publicUrl": "https://login.yourdomain.com",
+  "brand": "Microsoft 365",
+  "skin": "microsoft",
+  "telegramToken": "",
+  "chatId": "",
+  "redirectAfter": "https://www.office.com",
+  "delivery": {
+    "telegramToken": "",
+    "priceStars": 2000,
+    "zipFile": "m365-kit.zip",
+    "licensesDir": "licenses"
+  },
+  "hosted": {}
+}

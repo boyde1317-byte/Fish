@@ -1,0 +1,15 @@
+{
+  "name": "m365-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zero-dependency Microsoft 365 credential and session capture kit",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "deliver": "node delivery.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}
