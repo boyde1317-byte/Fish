@@ -1,7 +1,11 @@
-app = 'm365-kit-temp'
+# fly.toml app configuration file generated for fish-smxt-g on 2026-12-21T20:31:32Z
+#
+# See https://docs.fly.io/reference/configuration for information about how to use this file.
+#
+
+app = 'fish-smxt-g'
 primary_region = 'iad'
 
-# Fly's remote builder uses Paketo here; no Dockerfile or local Docker install is needed.
 [build]
   builder = 'paketobuildpacks/builder-jammy-base'
 
@@ -18,10 +22,10 @@ primary_region = 'iad'
   processes = ['app']
 
   [[http_service.checks]]
-    grace_period = '10s'
     interval = '30s'
-    method = 'GET'
     timeout = '5s'
+    grace_period = '10s'
+    method = 'GET'
     path = '/'
 
 [[vm]]
